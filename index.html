@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Học liệu số tương tác Tiếng Việt lớp 3: từ chỉ sự vật, hoạt động và đặc điểm.">
+  <title>Vườn từ Tiếng Việt | Học vui lớp 3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Về trang chủ"><span class="brand-icon">🌱</span><span>Vườn từ <b>Tiếng Việt</b></span></a>
+    <nav aria-label="Điều hướng chính">
+      <a href="#learn">Khám phá</a><a href="#games">Trò chơi</a><a href="#guide">Hướng dẫn</a>
+    </nav>
+    <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false">🔔 Âm thanh: tắt</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">HỌC MÀ CHƠI · CHƠI MÀ HỌC</span>
+        <h1>Khám phá<br><span>Vườn từ Tiếng Việt!</span></h1>
+        <p class="hero-lead">Cùng tìm hiểu và phân biệt <b>từ chỉ sự vật</b>, <b>từ chỉ hoạt động</b> và <b>từ chỉ đặc điểm</b> nhé!</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#learn">Bắt đầu khám phá <span>→</span></a><a class="text-link" href="#games">Đi đến trò chơi ↓</a></div>
+        <div class="hero-meta"><span>📚 Tiếng Việt lớp 3</span><span>⏱ Khoảng 10–15 phút</span><span>⭐ 2 trò chơi</span></div>
+      </div>
+      <div class="hero-art" aria-label="Minh họa khu vườn học tập">
+        <div class="sun">☀️</div><div class="cloud cloud-one">☁️</div><div class="cloud cloud-two">☁️</div>
+        <div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="sign sign-one">🐱<small>SỰ VẬT</small></div><div class="sign sign-two">🏃<small>HOẠT ĐỘNG</small></div><div class="sign sign-three">🌸<small>ĐẶC ĐIỂM</small></div>
+        <div class="flower flower-one">🌼</div><div class="flower flower-two">🌷</div><div class="flower flower-three">🌻</div>
+        <div class="butterfly">🦋</div>
+      </div>
+    </section>
+
+    <section class="section learn-section" id="learn">
+      <div class="section-heading"><span class="eyebrow">BƯỚC 1 · CÙNG ÔN TẬP</span><h2>Ba nhóm từ cần nhớ</h2><p>Đọc ví dụ và ghi nhớ câu hỏi gợi ý để nhận diện từng nhóm từ.</p></div>
+      <div class="concept-grid">
+        <article class="concept-card object-card"><div class="concept-emoji">🧸</div><span class="concept-tag">NHÓM 1</span><h3>Từ chỉ sự vật</h3><p>Là những từ gọi tên <b>người, con vật, đồ vật, cây cối...</b></p><div class="examples"><span>học sinh</span><span>con mèo</span><span>quyển sách</span><span>cây bàng</span></div><div class="question-hint">💡 Hỏi: Ai? Cái gì? Con gì?</div></article>
+        <article class="concept-card action-card"><div class="concept-emoji">⚽</div><span class="concept-tag">NHÓM 2</span><h3>Từ chỉ hoạt động</h3><p>Là những từ chỉ <b>việc làm, hoạt động</b> của người hoặc con vật.</p><div class="examples"><span>đọc</span><span>chạy</span><span>quét nhà</span><span>hót</span></div><div class="question-hint">💡 Hỏi: Làm gì?</div></article>
+        <article class="concept-card feature-card"><div class="concept-emoji">🌈</div><span class="concept-tag">NHÓM 3</span><h3>Từ chỉ đặc điểm</h3><p>Là những từ nêu <b>đặc điểm, tính chất</b> của người hoặc sự vật.</p><div class="examples"><span>xinh đẹp</span><span>cao</span><span>chăm chỉ</span><span>đỏ thắm</span></div><div class="question-hint">💡 Hỏi: Thế nào?</div></article>
+      </div>
+      <div class="remember"><span>🧠</span><p><b>Mẹo ghi nhớ:</b> Gọi tên người/vật → sự vật; nêu việc làm → hoạt động; miêu tả đặc điểm → đặc điểm.</p></div>
+    </section>
+
+    <section class="section games-section" id="games">
+      <div class="section-heading"><span class="eyebrow">BƯỚC 2 · THỬ TÀI CỦA EM</span><h2>Chinh phục thử thách</h2><p>Hoàn thành hai trò chơi để thu thập những ngôi sao tri thức.</p></div>
+      <div class="game-tabs" role="tablist" aria-label="Chọn trò chơi">
+        <button class="tab active" id="tab-sort" role="tab" aria-selected="true" aria-controls="game-sort">🎯 Trò chơi 1: Phân loại từ</button>
+        <button class="tab" id="tab-quiz" role="tab" aria-selected="false" aria-controls="game-quiz">🌻 Trò chơi 2: Giải cứu khu vườn</button>
+      </div>
+
+      <section class="game-panel" id="game-sort" role="tabpanel" aria-labelledby="tab-sort">
+        <div class="game-intro"><div><span class="game-label">THỬ THÁCH 1</span><h3>Nhà thám hiểm từ ngữ</h3><p>Chọn một từ, sau đó chọn nhóm từ phù hợp với từ đó.</p></div><div class="game-mascot">🧑‍🌾</div></div>
+        <div class="progress-row"><span id="sortProgressText">Câu 1 / 9</span><div class="progress-track"><div class="progress-fill" id="sortProgress" style="width:11.11%"></div></div><span class="score-pill">⭐ <b id="sortScore">0</b></span></div>
+        <div class="sort-area">
+          <div class="word-stage"><span class="small-label">TỪ CẦN KHÁM PHÁ</span><div class="word-display" id="sortWord">con thỏ</div><p id="sortPrompt">Từ này thuộc nhóm nào?</p></div>
+          <div class="category-options">
+            <button class="category-choice object-choice" data-category="object"><span>🧸</span><b>Từ chỉ sự vật</b><small>Ai? Cái gì? Con gì?</small></button>
+            <button class="category-choice action-choice" data-category="action"><span>🏃</span><b>Từ chỉ hoạt động</b><small>Làm gì?</small></button>
+            <button class="category-choice feature-choice" data-category="feature"><span>🌈</span><b>Từ chỉ đặc điểm</b><small>Thế nào?</small></button>
+          </div>
+        </div>
+        <div class="feedback" id="sortFeedback" aria-live="polite">🌟 Em hãy chọn nhóm từ mà em cho là đúng nhé!</div>
+        <div class="game-controls"><button class="btn btn-primary" id="sortNext" disabled>Câu tiếp theo →</button><button class="btn btn-light" id="sortRestart">↻ Chơi lại</button></div>
+        <div class="result-box hidden" id="sortResult"></div>
+      </section>
+
+      <section class="game-panel hidden" id="game-quiz" role="tabpanel" aria-labelledby="tab-quiz">
+        <div class="game-intro"><div><span class="game-label">THỬ THÁCH 2</span><h3>Giải cứu khu vườn</h3><p>Đọc câu văn và tìm từ được hỏi. Mỗi đáp án đúng giúp khu vườn thêm tươi đẹp!</p></div><div class="game-mascot">🌻</div></div>
+        <div class="progress-row"><span id="quizProgressText">Câu 1 / 6</span><div class="progress-track"><div class="progress-fill" id="quizProgress" style="width:16.66%"></div></div><span class="score-pill">⭐ <b id="quizScore">0</b></span></div>
+        <div class="quiz-card"><span class="small-label" id="quizType">TÌM TỪ CHỈ SỰ VẬT</span><p class="sentence" id="quizSentence">Chú mèo nằm ngủ trên chiếc ghế.</p><p class="question" id="quizQuestion">Từ nào chỉ con vật?</p><div class="answer-grid" id="quizAnswers"></div></div>
+        <div class="feedback" id="quizFeedback" aria-live="polite">🌼 Hãy đọc kĩ câu văn trước khi chọn đáp án.</div>
+        <div class="game-controls"><button class="btn btn-primary" id="quizNext" disabled>Câu tiếp theo →</button><button class="btn btn-light" id="quizRestart">↻ Chơi lại</button></div>
+        <div class="result-box hidden" id="quizResult"></div>
+      </section>
+    </section>
+
+    <section class="section summary-section" id="summary">
+      <div class="summary-card"><div class="summary-icon">🏆</div><div><span class="eyebrow">BƯỚC 3 · GHI NHỚ</span><h2>Em đã trở thành nhà thám hiểm từ ngữ!</h2><p>Hãy luôn nhớ: từ ngữ giúp chúng ta gọi tên sự vật, kể về hoạt động và miêu tả đặc điểm của thế giới xung quanh.</p><a class="btn btn-primary" href="#learn">Ôn tập lại kiến thức ↑</a></div></div>
+    </section>
+
+    <section class="section guide-section" id="guide">
+      <div class="section-heading"><span class="eyebrow">DÀNH CHO GIÁO VIÊN</span><h2>Gợi ý tổ chức hoạt động</h2><p>Học liệu được thiết kế để sử dụng trong hoạt động luyện tập, củng cố kiến thức.</p></div>
+      <div class="guide-grid"><article><span>01</span><h3>Giao nhiệm vụ</h3><p>Giáo viên hướng dẫn học sinh truy cập học liệu, quan sát phần ôn tập và nêu yêu cầu của từng trò chơi.</p></article><article><span>02</span><h3>Học sinh thực hành</h3><p>Học sinh làm việc cá nhân hoặc theo nhóm, lần lượt trả lời câu hỏi và đọc phản hồi sau mỗi lượt chơi.</p></article><article><span>03</span><h3>Nhận xét, củng cố</h3><p>Giáo viên quan sát kết quả, yêu cầu học sinh giải thích cách phân loại và khái quát dấu hiệu nhận biết ba nhóm từ.</p></article></div>
+      <div class="teacher-note"><b>📌 Lưu ý sư phạm:</b> Điểm số có vai trò khuyến khích. Giáo viên cần chú trọng yêu cầu học sinh giải thích vì sao từ được xếp vào nhóm đó, tránh học sinh chỉ đoán đáp án.</div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand">🌱 Vườn từ Tiếng Việt</div><p>Học liệu số hỗ trợ dạy học Tiếng Việt lớp 3</p><p class="footer-small">Thiết kế phục vụ hoạt động luyện tập – củng cố kiến thức.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
